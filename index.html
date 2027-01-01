@@ -2,9 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>osjupiter</title>
-<meta http-equiv="refresh" content="0; url=/blog/">
-<link rel="canonical" href="https://osjupiter.github.io/blog/">
+<meta name="description" content="Projects and articles by osjupiter: a renderer for Strudel songs, an fio command builder, and notes on storage and kernels.">
+<link rel="canonical" href="https://osjupiter.github.io/">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="osjupiter">
+<meta property="og:title" content="osjupiter">
+<meta property="og:description" content="Projects and articles by osjupiter: a renderer for Strudel songs, an fio command builder, and notes on storage and kernels.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://osjupiter.github.io/">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -13,8 +21,29 @@
   "url": "https://osjupiter.github.io/"
 }
 </script>
+<style>
+/* The look of /blog/ */
+:root { color-scheme: dark; --bg: #0c0c0c; --bg2: #151515; --fg: #d4d4d4; --fg2: #999; --accent: #0af; --mono: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace }
+* { margin: 0; padding: 0; box-sizing: border-box }
+body { background: var(--bg); color: var(--fg); font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.7 }
+main { max-width: 860px; margin: 0 auto; padding: 40px 24px }
+h1 { margin-bottom: 32px; color: #fff; font: 700 1.6em/1.7 var(--mono) } h1 span { color: var(--accent) }
+ul { list-style: none }
+li a { display: block; margin-bottom: 20px; padding: 20px 24px; border: 1px solid #222; border-radius: 6px; background: var(--bg2); color: var(--fg2); text-decoration: none; transition: border-color .15s }
+li a:is(:hover, :focus-visible) { border-color: var(--accent) } a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+strong { display: block; margin-bottom: 4px; color: #eee; font-size: 1.15em }
+footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid #222; font-size: .85em } footer a { color: var(--accent) }
+</style>
 </head>
 <body>
-<p>Moved to <a href="/blog/">osjupiter — articles</a>.</p>
+<main>
+<h1><span aria-hidden="true">$</span> osjupiter</h1>
+<ul>
+<li><a href="/rekodo/"><strong>rekodo</strong>Write a Strudel song, play it and save it as WAV in your browser.</a></li>
+<li><a href="/fioarg/"><strong>fioarg</strong>Build fio benchmark commands by clicking through options.</a></li>
+<li><a href="/blog/"><strong>Articles</strong>Notes on storage, kernels, and things measured rather than assumed.</a></li>
+</ul>
+<footer><a href="https://github.com/osjupiter">github.com/osjupiter</a></footer>
+</main>
 </body>
 </html>
